@@ -1,0 +1,1 @@
+LAUNCHER.exe -spoofer true -sid 94000 -secureboot -lightweight -lite
